@@ -19,7 +19,7 @@ Bu dosya bütün projelerin giriş noktası. Her projenin ayrıntısı kendi dep
 | mutabakat-platform | mutabakat.com: ekstre karşılaştırma, e-Mutabakat robotu, hedef kitle, dijital şirket ve diğer modüller | huseyincanpulat/mutabakat-platform | app.mutabakat.com, mutabakat.com | Canlı, günlük geliştirme |
 | robbot-dijital-sirket | Robbot Dijital Şirket (dijital ikiz şirket platformu, modül mağazası, Blueprint) | huseyincanpulat/robbot-dijital-sirket | Vercel: robbot-dijital-sirket (demo modu) | Kod tamam, veritabanı kurulumu bekliyor |
 | dijital-sirket-moduller | Dijital Şirket modül paketleri (dalga 1–4) | huseyincanpulat/dijital-sirket-moduller | – | Paketler hazır |
-| tahsila-platform | Tahsila: alacak yönetimi, tahsilat, itiraz, kredi riski (SaaS) | huseyincanpulat/tahsila-platform | ? | Faz 1 + kredi riski tamam (19.10'dan beri bekliyor) |
+| tahsila-platform | Tahsila: alacak yönetimi, tahsilat, itiraz, kredi riski (SaaS) | huseyincanpulat/tahsila-platform | tahsila-platform.vercel.app (`o2c-forum` dalı) | 13.12.2026: Order to Cash geliştirmesi ve Forum One gerçek veri hesabı hazır; Forum sunumu 14.12.2026 10:00 |
 | servis-kapinda | Servis Kapında: beyaz eşya / ev arızası acil servis yönlendirme | huseyincanpulat/servis-kapinda | ? | Demo (28.10'dan beri bekliyor) |
 | kronnika-ikiz | Kronnika Dijital Şirket demosu | huseyincanpulat/kronnika-ikiz | kronnika-dijital-sirket.vercel.app | 31.10'da Kıvanç'a devredildi; devir tamam (Hüseyin, 20.11.2026) |
 | robotik-temizlik | Robotik temizlik şirketi (çalışma adı: Robotic Cleaning – Smart Facility Services): robotik zemin + cam temizliği ve şirketi yöneten platform | huseyincanpulat/robotik-temizlik | robotik-temizlik.vercel.app | Marka: Pırıl. Site 3. sürüm (sinematik, temsili fotoğraflı) yayında, form kayıt alıyor; yönetim paneli (talepler) canlıda |
@@ -44,7 +44,8 @@ Bu dosya bütün projelerin giriş noktası. Her projenin ayrıntısı kendi dep
 - Her projenin kendi kuralları o deponun CLAUDE.md'sinde.
 
 ## Açık sorular (genel)
-- tahsila-platform ve servis-kapinda için canlı adres / Vercel projesi var mı?
+- servis-kapinda için canlı adres / Vercel projesi var mı?
+- Tahsila (13.12.2026): Forum sunumu 14.12.2026 Pazartesi 10:00. Sunumdan önce Forum'dan verinin tahsilat platformuna yüklenmesi için tek satırlık yazılı teyit; takibe başlamadan önce güncel açık kalem dökümü. Kiracılara ileti gönderimi kapalı, açıkça onay verilmeden açılmaz.
 
 ## Gelen kayıtlar
 Yeni kayıtlar en alta eklenir; aktarılınca başına "→ aktarıldı" yazılır.
