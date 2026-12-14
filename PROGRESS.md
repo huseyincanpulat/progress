@@ -45,6 +45,7 @@ Bu dosya bütün projelerin giriş noktası. Her projenin ayrıntısı kendi dep
 
 ## Açık sorular (genel)
 - servis-kapinda için canlı adres / Vercel projesi var mı?
+- Tahsila (14.12.2026 10:40): Forum One ekibine (4 kişi) Teams daveti (bugün 11:00–11:45), tanıtım e-postası ve kişiye özel şifresiz giriş bağlantıları (7 gün) gitti. E-postada Dynamics entegrasyonu (bir saatte bağlantı) ve WhatsApp / sesli kanallar yazıldı; ikisi de platformda henüz bağlı değil, sırada.
 - Tahsila (13.12.2026): Forum sunumu 14.12.2026 Pazartesi 10:00. Sunumdan önce Forum'dan verinin tahsilat platformuna yüklenmesi için tek satırlık yazılı teyit; takibe başlamadan önce güncel açık kalem dökümü. Kiracılara ileti gönderimi kapalı, açıkça onay verilmeden açılmaz. Tahsilat Odası canlandırmadır (gerçek gönderim yok). 14.12.2026 gece: Ses ve Karakter Stüdyosu ve ekip görseli canlıda; gerçek ses için Vercel'e `ELEVENLABS_API_KEY` girilmesi ve yeni yayın gerekiyor (girilmezse tarayıcı sesi). Ekip görselinin herkese açık giriş sayfasına konması Hüseyin'in kararını bekliyor. Dynamics ekran adları (Müşteri Defter Girişleri, Hatırlatıcılar) Forum'dan ekran görüntüsüyle teyit edilecek.
 
 ## Gelen kayıtlar
