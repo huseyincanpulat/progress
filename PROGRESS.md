@@ -77,5 +77,7 @@ Yeni kayıtlar en alta eklenir; aktarılınca başına "→ aktarıldı" yazıl�
 - Site 3. sürüm: Hüseyin'in seçimiyle sinematik, fotoğraflı tasarıma geçildi; 3 temsili görsel (yapay zekâ) eklendi ve etiketlendi.
 
 ### 2026-12-28 · Claude (bulut) · tahsila-platform
-- Gece / gündüz görünümü hazır, canlıda değil: `claude/gece-gunduz` dalında, Hüseyin'in örnek onayını bekliyor. Açılış bugünkü gündüz görünümü; seçim tarayıcıda hatırlanır. Ayrıntı deponun PROGRESS.md dosyasında.
-- Fiyat paketleri ayrı görevde, `fiyat-paketleri` dalında.
+- Gece / gündüz görünümü yayında (28.12.2026 04:23, Hüseyin'in onayı: "Al al."): düğme sağ üstte, bütün firmalarda görünür; açılış gündüz, seçim tarayıcıda hatırlanır. Borçlu sayfası, e-postalar ve yazdırma hep gündüz.
+- Canlıda ana sayfa, Fiyatlar ve giriş sayfası iki görünümde kontrol edildi. Giriş arkasındaki ekranlara canlıda bakılmadı; 50 ekran yayından önce uydurma veriyle kontrol edildi.
+- Fiyat paketleri de ana dalda ve yayında; birleştirmede korundu.
+- Kalan: `claude/gece-gunduz-ornek` yalnız örnek için açılmış geçici dal, silinebilir.
