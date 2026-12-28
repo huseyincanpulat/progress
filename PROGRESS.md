@@ -75,3 +75,7 @@ Yeni kayıtlar en alta eklenir; aktarılınca başına "→ aktarıldı" yazıl�
 - Site yeniden tasarlandı (2. sürüm): yeni giriş, örnek operasyon ekranı, önce/sonra karşılaştırması, sık sorulan sorular, zemin ve cam hizmet sayfaları, arama motoru ayarları. Sitedeki iki vaat (bir iş günü içinde arama, ücretsiz keşif) Hüseyin'in onayını bekliyor.
 - ui-ux-pro-max rehberiyle site ve panel denetlendi: cep menüsü, odak ve kontrast, dokunma hedefleri, form hata özeti, panelde bekleme göstergeleri ve şifre göster/gizle eklendi.
 - Site 3. sürüm: Hüseyin'in seçimiyle sinematik, fotoğraflı tasarıma geçildi; 3 temsili görsel (yapay zekâ) eklendi ve etiketlendi.
+
+### 2026-12-28 · Claude (bulut) · tahsila-platform
+- Gece / gündüz görünümü hazır, canlıda değil: `claude/gece-gunduz` dalında, Hüseyin'in örnek onayını bekliyor. Açılış bugünkü gündüz görünümü; seçim tarayıcıda hatırlanır. Ayrıntı deponun PROGRESS.md dosyasında.
+- Fiyat paketleri ayrı görevde, `fiyat-paketleri` dalında.
