@@ -81,3 +81,7 @@ Yeni kayıtlar en alta eklenir; aktarılınca başına "→ aktarıldı" yazıl�
 - Canlıda ana sayfa, Fiyatlar ve giriş sayfası iki görünümde kontrol edildi. Giriş arkasındaki ekranlara canlıda bakılmadı; 50 ekran yayından önce uydurma veriyle kontrol edildi.
 - Fiyat paketleri de ana dalda ve yayında; birleştirmede korundu.
 - Kalan: `claude/gece-gunduz-ornek` yalnız örnek için açılmış geçici dal, silinebilir.
+
+### 2026-12-30 · Claude (bulut) · e-Mutabakat (eski platform)
+- Yapılanlar: Erişilebilen 222 projenin Kullanıcı Yönetimi listeleri okundu (yalnız okuma, yetki değişikliği yok); 217 projenin listesi alındı, 5 projede yetki yok. 4.666 yetki satırı, 1.206 farklı e-posta. Liste claude.ai'de özel tabloda: "e-Mutabakat yetkili kullanıcılar".
+- Sıradaki: Hüseyin listeye bakıp hangi yetkilerin kaldırılacağına karar verecek (sadeleştirme).
