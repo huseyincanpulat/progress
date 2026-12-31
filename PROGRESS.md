@@ -1,6 +1,6 @@
 # PROGRESS — Merkez (tüm projeler)
 
-**Son güncelleme:** 2026-11-17
+**Son güncelleme:** 2026-12-31
 
 **Yeni oturum mu?** Önce [YENI-OTURUM.md](YENI-OTURUM.md): bilgisayara bağlı açma, depolar, kurallar, yayın düzeni, Melis robotları ve kendiliğinden çalışan izleme.
 
@@ -85,3 +85,8 @@ Yeni kayıtlar en alta eklenir; aktarılınca başına "→ aktarıldı" yazıl�
 ### 2026-12-30 · Claude (bulut) · e-Mutabakat (eski platform)
 - Yapılanlar: Erişilebilen 222 projenin Kullanıcı Yönetimi listeleri okundu (yalnız okuma, yetki değişikliği yok); 217 projenin listesi alındı, 5 projede yetki yok. 4.666 yetki satırı, 1.206 farklı e-posta. Liste claude.ai'de özel tabloda: "e-Mutabakat yetkili kullanıcılar".
 - Sıradaki: Hüseyin listeye bakıp hangi yetkilerin kaldırılacağına karar verecek (sadeleştirme).
+
+### 2026-12-31 · claude.ai sohbet (mobil) · genel (yapay zekâ video)
+- Yapılanlar: Instagram reel'i (yonguzellikvetarifler, limonlu kek) incelendi: "AI içeriği" etiketli, araç adı yok.
+- Tahmin: Seedance, ikinci olasılık Kling 3.0/4.0 (doğrulanmadı).
+- Sıradaki: aynı sahneyi Dreamina (Seedance) ve Kling'de Türkçe konuşmayla dene, karşılaştır.
