@@ -7,9 +7,7 @@
 Bu dosya bütün projelerin giriş noktası. Her projenin ayrıntısı kendi deposundaki PROGRESS.md'de.
 
 ## Hatırlatmalar (her oturumun başında söylenir)
-- mutabakat-platform: eski motorla onaylanmış bir rapor yeniden analiz kararı bekliyor (ayrıntı projenin PROGRESS.md'sinde, Sıradaki 1).
-- mutabakat-platform: "Sistem sağlığı" sayfası için Supabase erişim anahtarı Vercel'e girilecek, sağlık tablosu SQL'i çalıştırılacak (yazılı sohbette "sistem sağlığı, başlayalım").
-- mutabakat-platform: Google Search Console'da 8 yeni /rehber sayfası için "Dizine eklenmesini iste".
+- mutabakat-platform: "Sistem sağlığı" için Supabase'de Backups + Disk config "Read only" yetkili anahtar (yalnız Mutabakat projesi) oluşturulup Vercel'e `SUPABASE_YONETIM_ANAHTARI` adıyla girilecek; kod `yayin-bekleyen` dalında, yayından sonra denenecek.
 - robbot-dijital-sirket: Supabase + Vercel kurulumu yapılmadı (demo modunda).
 - robotik-temizlik (Pırıl): KVKK metni avukat onayı; alan adı ve marka tescili kontrolü; CIT A.Ş. amaç-konu / faaliyet kodu kontrolü; tedarikçi teklifleri.
 
@@ -90,3 +88,7 @@ Yeni kayıtlar en alta eklenir; aktarılınca başına "→ aktarıldı" yazıl�
 - Yapılanlar: Instagram reel'i (yonguzellikvetarifler, limonlu kek) incelendi: "AI içeriği" etiketli, araç adı yok.
 - Tahmin: Seedance, ikinci olasılık Kling 3.0/4.0 (doğrulanmadı).
 - Sıradaki: aynı sahneyi Dreamina (Seedance) ve Kling'de Türkçe konuşmayla dene, karşılaştır.
+
+### 2026-12-31 · claude.ai sohbet (mobil) · mutabakat-platform
+- Yapılanlar: İlk üç hatırlatma ele alındı. Eski motorlu rapor 05.11'de zaten yeniden analiz edilip onaylanmış. 8 rehberin 6'sı dizinde, kalan 2'si (Rusça, Özbekçe) için dizine ekleme istendi. Sistem sağlığı sayfası yazıldı (`yayin-bekleyen` dalı), SQL'i çalıştırıldı.
+- Sıradaki: Hüseyin anahtarı Vercel'e girecek; yayından sonra ilk saatlik ölçüm kontrol edilecek.
